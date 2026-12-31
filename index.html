@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça os projectos digitais de Isabel Augusto Games, incluindo o jogo Sobre Angola — Responde Se Sabes.">
+  <meta name="theme-color" content="#101827">
+  <title>Isabel Augusto Games — Projectos digitais</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1220; --panel:#131f32; --text:#f4f7fb; --muted:#b8c4d6; --accent:#f2bd55; --line:#29384e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:radial-gradient(ellipse at 15% 0%,#1c3150 0,transparent 42%),var(--bg); color:var(--text); line-height:1.6; }
+    a { color:inherit; }
+    .wrap { width:min(1080px, calc(100% - 36px)); margin:auto; }
+    header { padding:26px 0; border-bottom:1px solid var(--line); }
+    .brand { font-weight:800; letter-spacing:.04em; font-size:1rem; }
+    .hero { padding:76px 0 58px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.76rem; font-weight:800; }
+    h1 { font-size:clamp(2.25rem,7vw,4.5rem); line-height:1.05; letter-spacing:-.045em; max-width:780px; margin:16px 0 20px; }
+    .intro { color:var(--muted); font-size:1.12rem; max-width:680px; }
+    .section-title { font-size:1.55rem; margin:0 0 20px; }
+    .projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; padding-bottom:72px; }
+    .card { background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018)); border:1px solid var(--line); border-radius:20px; padding:24px; min-height:220px; display:flex; flex-direction:column; }
+    .tag { color:var(--accent); font-size:.76rem; font-weight:800; text-transform:uppercase; letter-spacing:.1em; }
+    h3 { font-size:1.3rem; margin:12px 0 8px; }
+    .card p { color:var(--muted); margin:0 0 22px; }
+    .link { display:inline-flex; align-items:center; gap:8px; margin-top:auto; color:var(--accent); font-weight:750; text-decoration:none; }
+    .link:hover { text-decoration:underline; }
+    .note { border-top:1px solid var(--line); padding:26px 0 42px; color:var(--muted); font-size:.92rem; }
+    footer { border-top:1px solid var(--line); padding:22px 0 34px; color:var(--muted); font-size:.85rem; }
+    @media (max-width:600px) { .hero { padding:54px 0 42px; } .card { min-height:190px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">ISABEL AUGUSTO GAMES</div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Ideias que ganham vida</div>
+      <h1>Projectos digitais feitos para aprender, criar e simplificar.</h1>
+      <p class="intro">Este é o espaço oficial para conhecer os projectos desenvolvidos por Isabel Augusto Games. Descubra as experiências disponíveis e acompanhe as novidades.</p>
+    </section>
+    <section aria-labelledby="projects-title">
+      <h2 class="section-title" id="projects-title">Os nossos projectos</h2>
+      <div class="projects">
+        <article class="card">
+          <div class="tag">Jogo disponível</div>
+          <h3>Sobre Angola — Responde Se Sabes</h3>
+          <p>Um jogo de perguntas e respostas para testar e aprofundar os conhecimentos sobre Angola, a sua história, geografia e cultura.</p>
+          <a class="link" href="https://isabelaugustogames.github.io/sobre-angola/jogar.html">Jogar agora <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <div class="tag">Em desenvolvimento</div>
+          <h3>DOCUMATE</h3>
+          <p>Uma ferramenta digital pensada para simplificar a criação, organização e gestão de documentos.</p>
+        </article>
+        <article class="card">
+          <div class="tag">Em desenvolvimento</div>
+          <h3>Minha Família Virtual</h3>
+          <p>Um projecto interactivo em desenvolvimento, centrado na criação e evolução de uma família virtual.</p>
+        </article>
+        <article class="card">
+          <div class="tag">Em desenvolvimento</div>
+          <h3>Match &amp; Sort 3D</h3>
+          <p>Um jogo de organização e combinação de objectos em ambiente tridimensional.</p>
+        </article>
+      </div>
+    </section>
+    <section class="note">
+      <p>Os projectos são desenvolvidos de forma independente. As funcionalidades e a disponibilidade podem variar conforme a fase de desenvolvimento de cada projecto.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> Isabel Augusto Games. Todos os direitos reservados.</div>
+  </footer>
+</body>
+</html>
